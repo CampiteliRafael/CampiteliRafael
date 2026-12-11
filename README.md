@@ -14,7 +14,7 @@ No projeto, implementei fluxos de negócio, integração com gateway de pagament
 
 ## Experiência com desenvolvimento
 
-Atuei por 1 ano e 4 meses em uma equipe de produto para o varejo, contribuindo para aplicações web e mobile. Trabalhei na implementação e evolução de funcionalidades, integração com APIs, análise de requisitos e colaboração com diferentes disciplinas do time.
+Atuei por 1 ano e 4 meses em uma consultoria de software, contribuindo para aplicações web e mobile em um projeto para uma grande rede de varejo. Trabalhei na implementação e evolução de funcionalidades, integração com APIs, análise de requisitos e colaboração com diferentes disciplinas do time.
 
 Uso ferramentas de IA como apoio à pesquisa e implementação, revisando o código gerado e validando o comportamento com documentação e testes. No Ponte, estou estudando e documentando uma funcionalidade conversacional com IA; LLMs, embeddings e RAG fazem parte do escopo planejado, ainda não de uma funcionalidade implementada.
 
