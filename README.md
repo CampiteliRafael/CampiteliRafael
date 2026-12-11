@@ -1,44 +1,36 @@
-## Rafael Campiteli
+# Rafael Campiteli
 
-### Desenvolvedor Full Stack Web & Mobile.
+### Software Engineer | Full Stack Web & Mobile
 
-**React · TypeScript · Node.js · Express · APIs REST · SQL e NoSQL**
+Desenvolvo aplicações web e mobile, APIs e integrações, conectando interfaces, regras de negócio e dados. Tenho experiência profissional em uma consultoria de software, contribuindo para a evolução de produtos digitais para o varejo, e sigo aprofundando minha prática por meio de projetos próprios.
 
-Desenvolvo aplicações web & mobile conectando interfaces, serviços e dados. No front-end, trabalho com React, Next.js e TypeScript. No back-end, construo APIs e serviços com Node.js e Express, integrados a bancos de dados relacionais e não relacionais. Também tenho experiência com React Native e Expo.
+## Projeto em destaque
 
-Transformo requisitos em funcionalidades, integro aplicações a APIs e bancos de dados e testo fluxos para manter o software seguro e fácil de evoluir.
+### [Ponte — Plataforma de contratação de serviços](https://github.com/CampiteliRafael/ponte-servicos)
 
-Uso ferramentas de inteligência artificial para apoiar pesquisa e implementação. Reviso o código, valido as sugestões e protejo informações confidenciais durante esse processo.
+Aplicação em monorepo TypeScript para conectar clientes e prestadores de serviços. A solução combina uma aplicação Next.js que também atua como BFF, uma API NestJS organizada como monólito modular e um worker para tarefas em background. Usa PostgreSQL e Prisma para persistência, Redis e BullMQ para processamento assíncrono, e Docker Compose para executar os serviços em conjunto.
 
-## Competências técnicas
+No projeto, implementei fluxos de negócio, integração com gateway de pagamento em **staging** e testes automatizados unitários, de integração e end-to-end. Também investiguei e corrigi regressões, incluindo o tratamento da sessão expirada, e documento decisões técnicas para apoiar a evolução do sistema. O gateway está em staging: o projeto não processa pagamentos reais.
 
-**Front-end:** React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Vite  
-**Back-end:** Node.js, Express, APIs REST  
-**Dados:** PostgreSQL, MongoDB, Redis, Prisma, TypeORM  
+## Experiência com desenvolvimento
+
+Na CI&T, atuei por 1 ano e 4 meses em uma equipe de produto para o varejo, contribuindo para aplicações web e mobile. Trabalhei na implementação e evolução de funcionalidades, integração com APIs, análise de requisitos e colaboração com diferentes disciplinas do time.
+
+Uso ferramentas de IA como apoio à pesquisa e implementação, revisando o código gerado e validando o comportamento com documentação e testes. No Ponte, estou estudando e documentando uma funcionalidade conversacional com IA; LLMs, embeddings e RAG fazem parte do escopo planejado, ainda não de uma funcionalidade implementada.
+
+## Tecnologias
+
+**Web:** TypeScript, JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Vite  
+**Mobile:** React Native, Expo  
+**Back-end e APIs:** Node.js, Express, NestJS, APIs REST, Swagger  
+**Dados e filas:** PostgreSQL, MongoDB, Redis, Prisma, TypeORM, BullMQ  
 **Testes:** Vitest, Jest, React Testing Library, MSW, Playwright  
-**Ferramentas:** Git, GitHub, Docker, Docker Compose, Postman, Swagger, Jira, Figma
+**Infraestrutura e ferramentas:** Docker, Docker Compose, Git, GitHub, Postman, Jira, Figma  
+**Integrações:** AWS S3, gateway de pagamento em ambiente de staging
 
-## Projetos em destaque
+## Outros projetos
 
-### FinTrack — Gestão financeira pessoal
-Aplicação full stack para acompanhar contas, transações, metas e parcelamentos.  
-[Repositório](https://github.com/CampiteliRafael/FinTrack)
-
-### FlowDesk — Central de solicitações
-MVP demonstrativo com pesquisa, filtros, paginação, histórico, estados de interface e testes automatizados.  
-[Repositório](https://github.com/CampiteliRafael/FlowDesk)
-
-### CodeLeap Network — Aplicação social
-Aplicação de posts com operações CRUD, busca, filtros, testes e interface responsiva.  
-[Repositório](https://github.com/CampiteliRafael/codeleap-network)
-
-### Podcast Management API
-API para gerenciamento de podcasts, episódios e métricas, com integração de armazenamento AWS S3.  
-[Repositório](https://github.com/CampiteliRafael/api_podcasts)
-
-### Feedback App
-Aplicação full stack para registro e moderação de feedbacks.  
-[Repositório](https://github.com/CampiteliRafael/projetofeedbacks)
+[Explore meus repositórios no GitHub](https://github.com/CampiteliRafael?tab=repositories)
 
 ## Contato
 
